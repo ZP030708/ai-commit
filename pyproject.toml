@@ -1,0 +1,17 @@
+[project]
+name = "ai-commit"
+version = "0.1.0"
+description = "AI-powered Git commit message generator"
+requires-python = ">=3.10"
+dependencies = [
+    "openai>=1.0",
+    "click>=8.0",
+    "rich>=13.0",
+]
+
+[project.scripts]
+ai-commit = "ai_commit.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
